@@ -1,0 +1,9 @@
+../Core/Src/led_effect.c:20:6:led_effect_stop	16	static
+../Core/Src/led_effect.c:29:6:led_effect	32	static
+../Core/Src/led_effect.c:37:5:get_current_effect	4	static
+../Core/Src/led_effect.c:45:6:led_effect_1	8	static
+../Core/Src/led_effect.c:64:6:led_effect_2	8	static
+../Core/Src/led_effect.c:90:6:led_effect_3	8	static
+../Core/Src/led_effect.c:118:6:led_effect_4	8	static
+../Core/Src/led_effect.c:144:6:turn_on_all_leds	8	static
+../Core/Src/led_effect.c:155:6:turn_off_all_leds	8	static
